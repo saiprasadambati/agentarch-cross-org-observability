@@ -1,0 +1,18 @@
+[project]
+name = "agentarch-cross-org-observability"
+version = "0.1.0"
+description = "IEEE AgentArch 2027 Experiment: Cross-Organizational Observability and Evaluation in Buyer-Seller Multi-Agent Systems"
+requires-python = ">=3.11"
+dependencies = [
+    "langgraph>=1.3.0",
+    "langchain>=1.7.0",
+    "langchain-core>=1.9.0",
+    "langchain-ollama>=1.2.0",
+    "langchain-openai>=1.8.0",
+    "langchain-google-genai>=4.6.0",
+    "mlflow>=3.18.0",
+    "opentelemetry-api>=1.46.0",
+    "opentelemetry-sdk>=1.46.0",
+    "pydantic>=2.14.0",
+    "tabulate>=0.10.0",
+]
